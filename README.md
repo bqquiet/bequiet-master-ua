@@ -1,71 +1,63 @@
 # bequiet.
 
-Personal portfolio & blog. Built with Vanilla HTML, CSS, and JavaScript — no frameworks, no build tools.
+Personal portfolio and blog built with vanilla HTML, CSS and JavaScript on the front end, and Node.js with Express on the back end.
 
-🔗 [**Live Demo**](https://bqquiet.github.io/bequiet-master-ua/)
-
----
-
-## 🎨 Interface
-
-| Light Theme | Dark Theme |
-| :---: | :---: |
-| <img src="light-theme.png" alt="Light Theme" width="400"/> | <img src="dark-theme.png" alt="Dark Theme" width="400"/> |
+**[🖥️ Open the website](https://bqquiet.github.io/bequiet-master-ua/)**
 
 ---
 
-## 🛠 Tech Stack
+## 🎨 Features
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  
+- **Light and dark themes**
+- **GitHub repository explorer** on the home page
+- **News** with articles, GitHub activity and tag filters
+- **About** with skills and a professional timeline
+- **Contact** form and links
+- **Admin panel** for content management
 
-**Backend**  
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+## 📸 Preview
 
-**Database & Realtime**  
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)  
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+<table>
+  <tr>
+    <td><img src="light-theme.png" alt="Light theme"></td>
+    <td><img src="dark-theme.png" alt="Dark theme"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Light theme</sub></td>
+    <td align="center"><sub>Dark theme</sub></td>
+  </tr>
+</table>
 
----
+## 🛠️ Stack
 
-## 📂 Pages
+`HTML` `CSS` `JavaScript` · `Node.js` `Express` · `SQLite` `Socket.io`
 
-* **`/` (Home)** — Bio, tech stack overview, and GitHub repository explorer.
-* **`/news` (News)** — Articles, GitHub activity, and tag filters.
-* **`/about` (About)** — Skills and professional timeline.
-* **`/contact` (Contact)** — Links and contact form.
-* **`/admin` (Admin)** — Protected panel for content management.
+## 📁 Structure
 
----
+```
+index.html   page markup
+style.css    styles and themes
+app.js       client logic
+server.js    Express server, API and database
+```
 
-## 🚀 How to Run Locally
-
-Clone the repository, open your terminal in the project folder, and run:
+## ⚡ Getting started
 
 ```bash
-# Install dependencies
 npm install
-
-# Start the server
 npm start
+```
 
-``` 
-
-The app will open at [http://localhost:3000](http://localhost:3000)
-
----
-
-## 📫 Contact
-
-* **Email:** [bakalejkoandrij@gmail.com](mailto:bakalejkoandrij@gmail.com)
-* **LinkedIn:** [linkedin.com/in/andrii-bakaleiko](https://linkedin.com/in/andrii-bakaleiko)
-* **GitHub:** [github.com/bqquiet](https://github.com/bqquiet)
+Open [http://localhost:3000](http://localhost:3000).
 
 ---
 
-<div align="center">
-  <b>made by <a href="https://github.com/bqquiet">bqquiet</a></b>
-</div>
+## 📬 Contact
+
+- **Email:** [bakalejkoandrij@gmail.com](mailto:bakalejkoandrij@gmail.com)
+- **LinkedIn:** [linkedin.com/in/andrii-bakaleiko](https://linkedin.com/in/andrii-bakaleiko)
+- **GitHub:** [github.com/bqquiet](https://github.com/bqquiet)
+
+---
+
+<p align="center"><b>made by <a href="https://github.com/bqquiet">bqquiet</a></b></p>
